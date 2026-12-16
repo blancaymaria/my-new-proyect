@@ -3,7 +3,7 @@
 
 SterilPlan AI: planificación predictiva del instrumental y la carga de trabajo en una central de esterilización hospitalaria
 
-## Resumen
+## Summary
 
 SterilPlan AI es un sistema de apoyo a la decisión para responsables de centrales de esterilización. Usa la programación quirúrgica y el histórico de actividad para hacer tres cosas:
 
