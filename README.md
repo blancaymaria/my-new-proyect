@@ -51,7 +51,7 @@ Esta es una situación de ejemplo. Si el sistema detecta que el jueves habrá un
 
 <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/e69d2ea3-6609-53a8-b929-d4b727a4f96c/89322179-e496-546b-83ba-bb09acabe3bd.jpg" width="300">
 
-Demo:
+Demo 1:
 
 Demo (datos ficticios). La carpeta demo/ contiene un pequeño script en Python que calcula el porcentaje de la carga diaria que corresponde a cada fase del proceso. Los datos son inventados y no proceden de ningún hospital real. Para ejecutarlo: python demo/sterilplan_demo.py.
 
@@ -72,6 +72,33 @@ Esterilizacion 24.13%
 Almacenamiento y distribucion 11.14%
 
 En este ejemplo, la preparación y el empaquetado concentran más de un tercio de la carga. Esa fase sería la primera candidata a reforzar con personal.
+
+Demo 2:
+
+Clasificación de la carga mediante KNN
+
+Se incorpora un modelo de clasificación basado en el algoritmo K-Nearest Neighbors (KNN), utilizando la distancia euclídea para comparar jornadas de trabajo.
+
+El modelo utiliza cinco variables: número de cajas de instrumental recibidas, personal disponible, horas de trabajo, instrumental pendiente y equipos disponibles.
+
+A partir de datos históricos ficticios, identifica las tres jornadas más similares a la jornada que se desea analizar y clasifica su carga de trabajo como baja,
+
+media o alta.
+
+Antes de calcular las distancias se normalizan las variables para evitar que las diferencias de escala alteren los resultados.
+
+La demostración está implementada en Python y utiliza NumPy y Matplotlib. Los datos son simulados y no proceden de ningún hospital real.
+
+Archivo: demo/knn_esterilizacion.py
+
+Datos: demo/datos_esterilizacion.csv
+
+Para ejecutarla:
+
+python -m pip install numpy matplotlib
+
+python demo/knn_esterilizacion.py
+
 
 ## Fuentes y métodos de IA
 Datos (en el proyecto real):
