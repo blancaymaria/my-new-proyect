@@ -52,6 +52,7 @@ Esta es una situación de ejemplo. Si el sistema detecta que el jueves habrá un
 <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/e69d2ea3-6609-53a8-b929-d4b727a4f96c/89322179-e496-546b-83ba-bb09acabe3bd.jpg" width="300">
 
 Demo:
+
 Demo (datos ficticios). La carpeta demo/ contiene un pequeño script en Python que calcula el porcentaje de la carga diaria que corresponde a cada fase del proceso. Los datos son inventados y no proceden de ningún hospital real. Para ejecutarlo: python demo/sterilplan_demo.py.
 
 Suma los minutos de todas las fases (totMinutos).
