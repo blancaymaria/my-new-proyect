@@ -51,7 +51,8 @@ Esta es una situación de ejemplo. Si el sistema detecta que el jueves habrá un
 
 <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/e69d2ea3-6609-53a8-b929-d4b727a4f96c/89322179-e496-546b-83ba-bb09acabe3bd.jpg" width="300">
 
-Ejemplo de código:
+Demo:
+Demo (datos ficticios). La carpeta demo/ contiene un pequeño script en Python que calcula el porcentaje de la carga diaria que corresponde a cada fase del proceso. Los datos son inventados y no proceden de ningún hospital real. Para ejecutarlo: python demo/sterilplan_demo.py.
 ```
 def main():
     fases = ['Descontaminacion', 'Preparacion y empaquetado', 'Esterilizacion',
@@ -112,6 +113,8 @@ Métodos de IA:
 | Detectar patrones complejos con más datos | Redes neuronales (fase futura) |
 
 
+Los datos de la demostración están en demo/datos_ficticios.csv
+
 ## Desafíos
 
 Calidad de los datos: si el registro es incompleto o inconsistente, las predicciones pierden fiabilidad.
@@ -140,6 +143,8 @@ Aplicar redes neuronales cuando haya datos suficientes.
 
 Extender el modelo a otros hospitales de una misma red sanitaria.
 
+La demo es un punto de partida y que se ampliará con regresión y clasificación cuando haya más datos.
+
 
 ## Agradecimientos
 
@@ -150,5 +155,7 @@ Mi experiencia profesional en el entorno hospitalario y mi formación en Gestió
 Guías de formación en procesamiento estéril, como las de HSPA, para describir las fases del proceso.
 
 Herramientas: Python y sus librerías de análisis de datos, para la demostración con datos ficticios.
+
+Utilizada la herramienta de Git en GitHub
 
 Asistencia de IA para redactar y estructurar el proyecto.
