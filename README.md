@@ -48,9 +48,10 @@ Riesgo de retraso: la probabilidad de que una fase o un equipo llegue tarde a qu
 Propuesta de reparto: una sugerencia de asignación de personal y de ciclos de esterilizador por turno y fase.
 
 Esta es una situación de ejemplo. Si el sistema detecta que el jueves habrá una carga alta por varias cirugías ortopédicas, avisa con antelación. El responsable puede entonces reforzar un turno, adelantar la preparación de equipos o ajustar los ciclos. La decisión final siempre es suya.
+
 <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/e69d2ea3-6609-53a8-b929-d4b727a4f96c/89322179-e496-546b-83ba-bb09acabe3bd.jpg" width="300">
 
-This is how you create code examples:
+Ejemplo de código:
 ```
 def main():
     fases = ['Descontaminacion', 'Preparacion y empaquetado', 'Esterilizacion',
@@ -74,10 +75,15 @@ Para cada fase calcula 100.0 * minutos[i] / totMinutos, que es su porcentaje sob
 Imprime el resultado con dos decimales, igual que el código original.
 
 Con estos datos ficticios, la salida aproximada sería:
+
 Descontaminacion 28.31%
+
 Preparacion y empaquetado 36.19%
+
 Esterilizacion 24.13%
+
 Almacenamiento y distribucion 11.14%
+
 En este ejemplo, la preparación y el empaquetado concentran más de un tercio de la carga. Esa fase sería la primera candidata a reforzar con personal.
 
 ## Data sources and AI methods
