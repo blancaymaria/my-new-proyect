@@ -53,22 +53,7 @@ Esta es una situación de ejemplo. Si el sistema detecta que el jueves habrá un
 
 Demo:
 Demo (datos ficticios). La carpeta demo/ contiene un pequeño script en Python que calcula el porcentaje de la carga diaria que corresponde a cada fase del proceso. Los datos son inventados y no proceden de ningún hospital real. Para ejecutarlo: python demo/sterilplan_demo.py.
-```
-def main():
-    fases = ['Descontaminacion', 'Preparacion y empaquetado', 'Esterilizacion',
-             'Almacenamiento y distribucion']
-    equipos = [42, 42, 38, 30]          # equipos de instrumental procesados en la jornada
-    minutos = [610, 780, 520, 240]      # minutos de trabajo dedicados a cada fase (datos ficticios)
 
-    totEquipos = sum(equipos)           # no se necesita en este ejercicio
-    totMinutos = sum(minutos)
-
-    for i in range(len(fases)):
-        porcentaje = 100.0 * minutos[i] / totMinutos
-        print("%s %.2f%%" % (fases[i], porcentaje))
-
-main()
-```
 Suma los minutos de todas las fases (totMinutos).
 
 Para cada fase calcula 100.0 * minutos[i] / totMinutos, que es su porcentaje sobre el total.
