@@ -3,7 +3,7 @@
 
 SterilPlan AI: planificación predictiva del instrumental y la carga de trabajo en una central de esterilización hospitalaria
 
-## Summary
+## Resumen
 
 SterilPlan AI es un sistema de apoyo a la decisión para responsables de centrales de esterilización. Usa la programación quirúrgica y el histórico de actividad para hacer tres cosas:
 
@@ -16,7 +16,7 @@ proponer una distribución de tareas por turno y fase del proceso.
 El objetivo es reducir retrasos, evitar picos de saturación y aprovechar mejor el personal, el instrumental y los esterilizadores.
 
 
-## Background
+## Antecedentes
 
 En una central de esterilización, el trabajo depende de la actividad quirúrgica. Esa actividad cambia cada día por las intervenciones programadas, las urgencias y los tipos de cirugía. Hoy la planificación suele basarse en la experiencia del equipo y en decisiones de última hora.
 
@@ -35,7 +35,7 @@ turnos mal dimensionados.
 El proyecto nace de mi experiencia en el hospital y de mi formación en Gestión de Ciudades Inteligentes y Sostenibles. Trata la central como un servicio con flujos de recursos que se pueden medir y optimizar, de forma parecida a otros servicios urbanos. Una mejor planificación también reduce el desperdicio de recursos, como ciclos innecesarios, energía, agua y horas extra.
 
 
-## How is it used?
+## ¿Cómo se utiliza?
 
 El responsable del servicio abre un panel cada día, o cada semana, y ve cuatro cosas:
 
@@ -86,29 +86,69 @@ Almacenamiento y distribucion 11.14%
 
 En este ejemplo, la preparación y el empaquetado concentran más de un tercio de la carga. Esa fase sería la primera candidata a reforzar con personal.
 
-## Data sources and AI methods
-Where does your data come from? Do you collect it yourself or do you use data collected by someone else?
-If you need to use links, here's an example:
-[Twitter API](https://developer.twitter.com/en/docs)
+## Fuentes y métodos de IA
+Datos (en el proyecto real):
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+programación quirúrgica y tipos de intervención,
 
-## Challenges
+registro de equipos de instrumental procesados y su tiempo en cada fase,
 
-What does your project _not_ solve? Which limitations and ethical considerations should be taken into account when deploying a solution like this?
+tiempos y número de ciclos de esterilizador,
 
-## What next?
+plantilla y turnos,
 
-How could your project grow and become something even more? What kind of skills, what kind of assistance would you  need to move on? 
+incidencias y retrasos pasados.
+
+Datos de la demostración: un conjunto ficticio generado para el ejemplo, sin ninguna información de pacientes ni de un hospital real.
+
+Métodos de IA:
+
+| Objetivo                                  | Técnica                        |
+| ----------------------------------------- | ------------------------------ |
+| Predecir cuántos equipos se necesitan     | Regresión lineal               |
+| Clasificar la jornada (baja, media, alta) | Clasificación                  |
+| Estimar el riesgo de retraso              | Probabilidad                   |
+| Repartir tareas y ciclos                  | Optimización                   |
+| Detectar patrones complejos con más datos | Redes neuronales (fase futura) |
 
 
-## Acknowledgments
+## Desafíos
 
-* list here the sources of inspiration 
-* do not use code, images, data etc. from others without permission
-* when you have permission to use other people's materials, always mention the original creator and the open source / Creative Commons licence they've used
-  <br>For example: [Sleeping Cat on Her Back by Umberto Salvagnin](https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg#filelinks) / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-* etc
+Calidad de los datos: si el registro es incompleto o inconsistente, las predicciones pierden fiabilidad.
+
+Imprevisibilidad: las urgencias no se pueden anticipar del todo, así que el sistema da estimaciones y no certezas.
+
+Protección de datos: solo se necesitan datos de actividad y de recursos, no de pacientes. Si se usan datos del personal, deben anonimizarse o agregarse y cumplir el RGPD.
+
+Supervisión humana: el sistema recomienda y la persona responsable decide. Ninguna sugerencia puede rebajar los requisitos de seguridad del proceso de esterilización.
+
+Sesgos: un modelo entrenado con un hospital concreto puede no funcionar en otro sin reentrenarlo.
+
+Aceptación del equipo: hay que explicar cómo se calculan las recomendaciones para que el personal confíe en ellas.
+
+## ¿Que viene despues?
+
+Optimizar los recursos humanos con planificación de turnos y descansos.
+
+Hacer un seguimiento del instrumental con trazabilidad, mantenimiento predictivo y detección de equipos incompletos.
+
+Medir indicadores de sostenibilidad, como consumo de energía, agua y productos por ciclo.
+
+Integrar el sistema con la programación quirúrgica en tiempo real.
+
+Aplicar redes neuronales cuando haya datos suficientes.
+
+Extender el modelo a otros hospitales de una misma red sanitaria.
+
+
+## Agradecimientos
+
+Curso Building AI (Elements of AI y Universidad de Helsinki) por la plantilla y los conceptos.
+
+Mi experiencia profesional en el entorno hospitalario y mi formación en Gestión de Ciudades Inteligentes y Sostenibles.
+
+Guías de formación en procesamiento estéril, como las de HSPA, para describir las fases del proceso.
+
+Herramientas: Python y sus librerías de análisis de datos, para la demostración con datos ficticios.
+
+Asistencia de IA para redactar y estructurar el proyecto.
